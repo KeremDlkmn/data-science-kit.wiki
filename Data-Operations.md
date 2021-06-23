@@ -42,7 +42,10 @@ In addition to operations such as finding and filling missing data, outlier valu
 
 It will be enough to create an object from the DataOperations, which is in the DataScienceKit class.
 
+Import DataScienceKit module
 ```python
+from data_science_kit import DataScienceKit
+
 data_operations = DataScienceKit.DataOperations()
 ```
 
