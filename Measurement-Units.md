@@ -2,6 +2,8 @@
 
 Units of Measure are divided into 2. These are "Measures of Central Tendency" and "Dispersion Measures".
 
+## Measurement Units Functions
+
 ## Measures of Central Tendency
 
 * Arithmetic Mean
@@ -30,7 +32,11 @@ Units of Measure are divided into 2. These are "Measures of Central Tendency" an
 
 It will be enough to create an object from the MeasurementUnits class, which is in the DataScienceKit class.
 
+Import DataScienceKit module
+
 ```python
+from data_science_kit import DataScienceKit
+
 measurement_units = DataScienceKit.MeasurementUnits()
 ```
 >The functions specified by the measurement_units object are accessed.
