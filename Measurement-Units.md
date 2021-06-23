@@ -4,7 +4,7 @@ Units of Measure are divided into 2. These are "Measures of Central Tendency" an
 
 ## Measurement Units Functions
 
-## Measures of Central Tendency
+### Measures of Central Tendency
 
 * Arithmetic Mean
 * Geometric Mean
@@ -13,7 +13,7 @@ Units of Measure are divided into 2. These are "Measures of Central Tendency" an
 * Mode
 * Quantiles
 
-## Dispersion Measures
+### Dispersion Measures
 
 * Range Of Change
 * Standart Deviation
@@ -21,7 +21,7 @@ Units of Measure are divided into 2. These are "Measures of Central Tendency" an
 * Kurtosis
 * Skewnewss
 
-## Other Measures
+### Other Measures
 
 * Find Minimum Value In List
 * Find Minimum Value In List
