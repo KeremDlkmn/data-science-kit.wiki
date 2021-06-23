@@ -1,3 +1,3 @@
 **Wiki**
 
-* [Home](https://github.com/KeremDlkmn/appstore-profile-scraper/wiki)
+* [Home](https://github.com/KeremDlkmn/data-science-kit/wiki)
