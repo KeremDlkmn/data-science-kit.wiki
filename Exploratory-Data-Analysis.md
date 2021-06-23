@@ -34,7 +34,10 @@ It helps determine how best to manipulate data sources to get the answers you ne
 
 It will be enough to create an object from the ExploratoryDataAnalysisclass, which is in the DataScienceKit class.
 
+Import DataScienceKit module
 ```python
+from data_science_kit import DataScienceKit
+
 exploratory_data_analysis = DataScienceKit.ExploratoryDataAnalysis()
 ```
 > The functions specified by the exploratory_data_analysis object are accessed.
